@@ -3,8 +3,6 @@ name: linux-bundle
 # Run it by hand (Actions tab) when you want the tar.gz; it is an artifact, not attached to releases.
 on:
   workflow_dispatch:
-  push:
-    branches: [bundle-test]
 permissions:
   contents: read
 jobs:
