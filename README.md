@@ -46,13 +46,11 @@ To get the checkout on a small data plan, use `git clone --depth 1 https://githu
 
 ### Without installing anything (self-contained build)
 
-When a release exists, the **Releases** page has `yank-linux-x86_64.tar.gz`, which carries Python, Qt, yt-dlp and spotdl. It only needs `ffmpeg` from your package manager:
+The **linux-bundle** workflow (Actions tab, "Run workflow") builds `yank-linux-x86_64.tar.gz` with Python, Qt, yt-dlp and spotdl inside. It is a large file (roughly 200 MB), so it is not attached to releases. It only needs `ffmpeg` from your package manager:
 
 ```sh
 tar xzf yank-linux-x86_64.tar.gz && ./Yank/Yank
 ```
-
-It is built in CI (`.github/workflows/bundle.yml`) on Ubuntu 22.04, so it is a larger download (roughly 200 MB) than the Arch package.
 
 ### From pip (any distro)
 
